@@ -1,0 +1,19 @@
+[project]
+name = "4641-evals"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "datasets>=4.3.0",
+    "inspect-ai>=0.3.140",
+    "inspect-evals>=0.3.102",
+    "ipykernel>=7.1.0",
+    "openai>=2.6.1",
+    "plotly>=6.5.0",
+    "requests>=2.32.5",
+    "rouge>=1.0.1",
+    "seaborn>=0.13.2",
+    "sentence-transformers>=5.1.2",
+    "streamlit>=1.51.0",
+]
